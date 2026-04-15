@@ -25,4 +25,12 @@
     <a href="https://solved.ac/bean0234"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=bean0234"/></a>
   </p>
  </div>
- 
+
+## Repository Numbering Policy
+
+| Range | Category |
+|-------|----------|
+| **1xx** | 외주 작업물 |
+| **2xx** | 학교 프로젝트 |
+| **3xx** | 개인(토이) 프로젝트 |
+| **4xx** | 취준 / 스터디 / PS |
