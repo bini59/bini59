@@ -5,7 +5,7 @@
 **React · Next.js · TypeScript로 만들고, 직접 배포하고, 직접 운영합니다.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-profile.bini59.dev-667eea?style=flat-square&logo=googlechrome&logoColor=white)](https://profile.bini59.dev)
-[![Blog](https://img.shields.io/badge/Blog-blog.bini59.dev-FF5722?style=flat-square&logo=rss&logoColor=white)](https://blog.bini59.dev)
+[![Blog](https://img.shields.io/badge/Blog-bini59.tistory.com-FF5722?style=flat-square&logo=tistory&logoColor=white)](https://bini59.tistory.com)
 [![Email](https://img.shields.io/badge/Email-contact%40bini59.dev-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@bini59.dev)
 
 </div>
